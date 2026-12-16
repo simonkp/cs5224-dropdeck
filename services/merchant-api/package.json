@@ -8,15 +8,15 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1146.0",
-    "@aws-sdk/client-s3": "^3.1146.0",
-    "@aws-sdk/client-scheduler": "^3.1146.0",
-    "@aws-sdk/client-sesv2": "3.1146.0",
-    "@aws-sdk/lib-dynamodb": "^3.1146.0",
+    "@aws-sdk/client-dynamodb": "^3.1189.0",
+    "@aws-sdk/client-s3": "^3.1189.0",
+    "@aws-sdk/client-scheduler": "^3.1189.0",
+    "@aws-sdk/client-sesv2": "3.1189.0",
+    "@aws-sdk/lib-dynamodb": "^3.1189.0",
     "@dropdeck/shared": "workspace:*"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "@types/node": "^22.20.5",
     "typescript": "~5.9.3",
     "vitest": "^4.0.0"
